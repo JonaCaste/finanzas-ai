@@ -1,0 +1,14 @@
+langchain
+langchain-text-splitters 
+langchain-community 
+bs4
+#langchain-openai
+langchain-ollama
+fastapi[standard]
+pandas
+langchain-core
+langchain-google-genai
+
+python-dotenv
+
+pypdf
