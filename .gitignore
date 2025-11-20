@@ -1,0 +1,6 @@
+.env
+context_files/
+
+env/
+
+**/__pycache__
